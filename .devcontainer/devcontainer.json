@@ -1,0 +1,17 @@
+{
+  "name": "Curso R - UNPABIMODAL",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "forwardPorts": [8787],
+  "portsAttributes": {
+    "8787": {
+      "label": "RStudio",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "containerEnv": {
+    "DISABLE_AUTH": "true"
+  },
+  "postAttachCommand": "sudo rstudio-server start"
+}
